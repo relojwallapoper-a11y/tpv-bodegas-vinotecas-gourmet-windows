@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TPV para Bodegas, Vinotecas y Tiendas Gourmet en Windows</title>
+  <meta name="description" content="Guía operativa para bodegas, vinotecas y tiendas gourmet: control de inventario por botella o caja, clasificación por añada y D.O., cestas de regalo y VeriFactu en Windows local.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://relojwallapoper-a11y.github.io/tpv-bodegas-vinotecas-gourmet-windows/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="TPV para Bodegas, Vinotecas y Tiendas Gourmet en Windows">
+  <meta property="og:description" content="Cómo gestionar botellas y cajas, separar añadas y denominaciones de origen, preparar lotes gourmet y ordenar la caja en Windows local.">
+  <meta property="og:url" content="https://relojwallapoper-a11y.github.io/tpv-bodegas-vinotecas-gourmet-windows/">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TPV para Bodegas, Vinotecas y Tiendas Gourmet en Windows">
+  <meta name="twitter:description" content="Control de botellas, cajas, añadas, D.O., cestas de regalo y tickets con VeriFactu en Windows para vinotecas y tiendas gourmet.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "TPV para Bodegas, Vinotecas y Tiendas Gourmet en Windows",
+    "description": "Guía práctica para vinotecas, bodegas y tiendas delicatessen sobre inventario por botella y caja, añadas, denominaciones de origen, cestas gourmet y VeriFactu en Windows.",
+    "inLanguage": "es",
+    "mainEntityOfPage": "https://relojwallapoper-a11y.github.io/tpv-bodegas-vinotecas-gourmet-windows/",
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Carrito5 TPV Bodegas, Vinotecas y Comercios Gourmet",
+      "operatingSystem": "Windows",
+      "applicationCategory": "BusinessApplication",
+      "url": "https://www.carrito5.com/tpv-bodegas-vinotecas-gourmet.html"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Cómo controlar el stock cuando se vende el mismo vino por botella suelta y por caja?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Conviene registrar la referencia base por botella y definir la presentación por caja de 6 o 12 unidades con su equivalente de descuento en almacén, evitando diferencias entre el lineal de tienda y la trastienda."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué incluye el Plan Inicio gratuito de Carrito5 para una vinoteca o tienda gourmet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El Plan Inicio permite trabajar en Windows local sin coste hasta 50 facturas al mes y mantiene ilimitados los artículos, clientes y proveedores, lo que resulta útil para comercios especializados con pocas ventas al día o durante una prueba comercial."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuáles son los plazos vigentes de VeriFactu para bodegas y vinotecas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El calendario vigente del Real Decreto 1007/2023 fija el 1 de enero de 2027 para sociedades y el 1 de julio de 2027 para autónomos. Cualquier referencia a un posible aplazamiento a octubre de 2028 no figura publicada de forma firme en el BOE."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #faf8f8;
+      --surface: #ffffff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --accent: #991b1b;
+      --accent-soft: #fee2e2;
+      --border: #e7e5e4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #1c1917, #7f1d1d);
+      color: #fff;
+      padding: 2.5rem 1.25rem;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    nav a {
+      color: #fecaca;
+      text-decoration: none;
+      margin-right: 1.25rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    nav a:hover { text-decoration: underline; }
+    h1 {
+      margin: 0.75rem 0 0.5rem;
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      line-height: 1.2;
+    }
+    main {
+      padding: 2rem 1.25rem 3rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+      margin: 1.25rem 0;
+    }
+    h2 {
+      margin-top: 0;
+      color: #1c1917;
+      font-size: 1.35rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: #f5f5f4;
+      font-weight: 600;
+    }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 1.5rem 1.25rem 2.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Navegación principal">
+        <a href="./">Guía TPV Bodegas y Vinotecas</a>
+        <a href="./cestas-regalo-y-verifactu.html">Cestas de regalo, devoluciones y VeriFactu</a>
+      </nav>
+      <h1>TPV para Bodegas, Vinotecas y Tiendas Gourmet en Windows</h1>
+      <p>Cómo controlar ventas por botella o caja, organizar referencias por añada y denominación de origen, agilizar la preparación de cestas y emitir tickets con VeriFactu en local sobre Windows.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>El orden diario de una vinoteca: botellas sueltas, cajas y añadas distintas</h2>
+      <p>En una bodega con venta al público, una vinoteca o un comercio delicatessen es habitual atender desde la compra rápida de una botella o una conserva hasta encargos de varias cajas o botellas especiales donde pocas ventas al día concentran gran parte de la jornada y cada venta pesa mucho. Si el catálogo mezcla añadas distintas bajo un mismo nombre o no distingue botella de caja, las existencias se descuadran enseguida y la atención en mostrador se vuelve lenta.</p>
+      <p>Utilizar un <a href="https://www.carrito5.com/tpv-bodegas-vinotecas-gourmet.html">TPV Carrito5 para bodegas, vinotecas y tiendas gourmet</a> en Windows local permite organizar familias, consultar existencias al instante, vender por botella o caja y emitir tickets con código QR y huella vinculados a VeriFactu sin depender de servicios externos.</p>
+      <div class="callout">
+        <strong>Criterio de catálogo:</strong> incluye bodega, denominación de origen, formato (75 cl, magnum, caja de 6) y añada en cada ficha para evitar confusiones cuando entra una cosecha nueva con distinta tarifa o reserva.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Estructura práctica para inventario y atención en mostrador</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Línea de producto</th>
+            <th>Organización recomendada en el TPV</th>
+            <th>Resultado en la operativa diaria</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Vinos por botella y por caja</td>
+            <td>Separar unidad suelta y formato caja de 6 o 12 con su código</td>
+            <td>Descuento exacto de almacén sin recuentos manuales continuos</td>
+          </tr>
+          <tr>
+            <td>Añadas y reservas</td>
+            <td>Diferenciar cosecha y Denominación de Origen en nombre o familia</td>
+            <td>Localización rápida ante consultas de maridaje o crianza</td>
+          </tr>
+          <tr>
+            <td>Producto gourmet y conservas</td>
+            <td>Agrupar por familia (aceites, quesos, ibéricos, dulces) y lote</td>
+            <td>Reposición ordenada de referencias de temporada</td>
+          </tr>
+          <tr>
+            <td>Cestas y regalos de empresa</td>
+            <td>Lotes combinados con posibilidad de ticket regalo o factura a cliente</td>
+            <td>Menos demoras en mostrador en campañas y fines de semana</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Para formatos que se venden fraccionados o en distintas medidas y presentaciones de regalo, también puedes consultar cómo se plantea la <a href="https://www.carrito5.com/tpv-tienda-perfumes-granel.html">gestión de venta fraccionada y a granel en tienda</a> y la <a href="https://www.carrito5.com/tpv-tienda-decoracion.html">organización de cestas, detalles y artículos de regalo</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>VeriFactu, trabajo en Windows local y opciones de licencia</h2>
+      <p>De cara a la adaptación fiscal del comercio, el calendario vigente del <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2023-24840" rel="noopener">Real Decreto 1007/2023 (VeriFactu)</a> establece el <strong>1 de enero de 2027</strong> para sociedades y el <strong>1 de julio de 2027</strong> para autónomos. Si circulan informaciones sobre un posible aplazamiento a octubre de 2028, conviene tener presente que no está publicado de forma firme en el BOE, por lo que es recomendable revisar la normativa oficial y contrastarlo con tu asesoría.</p>
+      <ul>
+        <li><strong>Plan Inicio gratis:</strong> permite operar en Windows local sin cuota mensual hasta <strong>50 facturas al mes</strong>, con <strong>artículos, clientes y proveedores ilimitados</strong> para probar todo el catálogo de vinos y delicatessen en mostrador o trabajar con pocas ventas al día.</li>
+        <li><strong>Licencia perpetua en Windows local:</strong> pago único de <strong>333 EUR</strong> para instalar el software en el equipo de la tienda sin mensualidades.</li>
+        <li><strong>Alternativa en la nube (Cuanube):</strong> opción cloud disponible por <strong>99,99 EUR/mes</strong> para negocios que prefieran trabajar en la nube.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Preguntas frecuentes del mostrador</h2>
+      <ul>
+        <li><strong>¿Se puede registrar toda la carta de vinos en el Plan Inicio gratuito?</strong> Sí, los artículos, clientes y proveedores son ilimitados; la limitación del plan gratuito se sitúa en hasta 50 facturas mensuales.</li>
+        <li><strong>¿Cómo se gestionan las cestas personalizadas y los cambios de regalo?</strong> Combinando productos en un lote o ticket regalo y conservando el historial en local. Ampliamos este flujo en <a href="./cestas-regalo-y-verifactu.html">la guía de cestas de regalo, devoluciones y VeriFactu</a>.</li>
+        <li><strong>¿La caja sigue funcionando si falla internet en una bodega con mala cobertura?</strong> Al ejecutarse como software de escritorio en Windows local, el cobro y la consulta de existencias siguen operativos en el equipo de mostrador.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Guía técnica independiente para bodegas, vinotecas y comercios gourmet · <a href="./cestas-regalo-y-verifactu.html">Ver anexo de cestas y VeriFactu</a></p>
+  </footer>
+</body>
+</html>
